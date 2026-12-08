@@ -1,0 +1,1497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ayush &amp; Diksha | Royal Mithila Vivah Nimantran</title>
+  <meta name="description" content="॥ श्री गणेशाय नमः ॥ श्री राधेकृष्णाय नमः ॥ श्री संतोषी मातायै नमः ॥ Cordially inviting you to the Royal Mithila Wedding of Ayush Kayastha &amp; Diksha Karn on March 3, 2027 (2083 Falgun 19 B.S.) in Janakpurdham." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --royal-crimson: #6B0F1A;
+      --deep-maroon: #3D050B;
+      --mithila-gold: #D4AF37;
+      --bright-gold: #F5E6B3;
+      --marigold: #E07A16;
+      --vermilion: #C82333;
+      --peacock-teal: #135D66;
+      --ivory-parchment: #FDF8EE;
+      --warm-cream: #F6ECD9;
+      --text-dark: #2C120E;
+      --text-muted: #5E3A34;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: var(--deep-maroon);
+      background-image:
+        radial-gradient(circle at 20% 20%, rgba(212, 175, 55, 0.08) 0%, transparent 45%),
+        radial-gradient(circle at 80% 80%, rgba(224, 122, 22, 0.08) 0%, transparent 45%);
+      color: var(--text-dark);
+      overflow-x: hidden;
+      line-height: 1.65;
+    }
+
+    /* ================= SLOW UNCURLING WRITING MOTION ================= */
+    .slow-write {
+      display: inline-block;
+      clip-path: inset(0 100% 0 0);
+      opacity: 0.08;
+      transform: translateX(-16px);
+      transition:
+        clip-path 4.2s cubic-bezier(0.16, 1, 0.3, 1),
+        opacity 3.4s ease-out,
+        transform 3.8s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .slow-write-block {
+      display: block;
+    }
+
+    .slow-write.writing-active,
+    .hero .slow-write {
+      clip-path: inset(0 0 0 0);
+      opacity: 1;
+      transform: translateX(0);
+    }
+
+    .hero .slow-write-delay-1 {
+      transition-duration: 3.6s, 3.0s, 3.4s;
+      transition-delay: 0.4s;
+    }
+    .hero .slow-write-delay-2 {
+      transition-duration: 4.4s, 3.6s, 4.0s;
+      transition-delay: 1.3s;
+    }
+    .hero .slow-write-delay-3 {
+      transition-duration: 4.6s, 3.8s, 4.2s;
+      transition-delay: 2.4s;
+    }
+
+    /* ================= FLOATING MARIGOLD PETALS ================= */
+    #petals-container {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 50;
+      overflow: hidden;
+    }
+
+    .petal {
+      position: absolute;
+      top: -20px;
+      width: 12px;
+      height: 16px;
+      background: radial-gradient(circle at 30% 30%, #FFB703, #E07A16);
+      border-radius: 50% 0 50% 50%;
+      opacity: 0.55;
+      animation: fall linear infinite;
+    }
+
+    @keyframes fall {
+      0% {
+        transform: translateY(-20px) rotate(0deg) translateX(0px);
+        opacity: 0;
+      }
+      15% { opacity: 0.6; }
+      85% { opacity: 0.5; }
+      100% {
+        transform: translateY(105vh) rotate(360deg) translateX(35px);
+        opacity: 0;
+      }
+    }
+
+    /* ================= DIGITAL INVITATION ENTRANCE OVERLAY ================= */
+    #entrance-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      background: radial-gradient(circle at center, #7D111E 0%, #2C0308 100%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 24px;
+      color: var(--bright-gold);
+      transition: transform 1.4s cubic-bezier(0.77, 0, 0.175, 1), opacity 1.2s ease;
+    }
+
+    #entrance-overlay.opened {
+      transform: translateY(-100%);
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .envelope-card {
+      max-width: 520px;
+      width: 100%;
+      padding: 42px 30px;
+      border: 3px double var(--mithila-gold);
+      border-radius: 20px;
+      background: linear-gradient(180deg, rgba(61, 5, 11, 0.92) 0%, rgba(38, 3, 7, 0.96) 100%);
+      box-shadow: 0 25px 70px rgba(0, 0, 0, 0.75), inset 0 0 30px rgba(212, 175, 55, 0.25);
+      position: relative;
+      animation: floatCard 3.8s ease-in-out infinite;
+    }
+
+    @keyframes floatCard {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-8px); }
+    }
+
+    .sacred-mantra {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.25rem;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      color: var(--bright-gold);
+      margin-bottom: 14px;
+      line-height: 1.5;
+    }
+
+    .envelope-title {
+      font-family: 'Cinzel Decorative', serif;
+      font-size: 2.25rem;
+      line-height: 1.25;
+      color: #FFF8E3;
+      text-shadow: 0 3px 14px rgba(212, 175, 55, 0.45);
+      margin: 14px 0 8px;
+    }
+
+    .envelope-subtitle {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.28rem;
+      font-style: italic;
+      color: var(--bright-gold);
+      margin-bottom: 28px;
+    }
+
+    .open-invite-btn {
+      background: linear-gradient(135deg, #F5E6B3 0%, #D4AF37 50%, #B5891C 100%);
+      color: #3A040A;
+      border: 2px solid #FFF4CC;
+      padding: 15px 36px;
+      font-family: 'Cinzel Decorative', serif;
+      font-weight: 700;
+      font-size: 1rem;
+      letter-spacing: 1px;
+      border-radius: 50px;
+      cursor: pointer;
+      box-shadow: 0 10px 28px rgba(212, 175, 55, 0.5);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .open-invite-btn:hover {
+      transform: scale(1.06);
+      box-shadow: 0 14px 36px rgba(245, 230, 179, 0.7);
+    }
+
+    /* ================= FLOATING MUSIC CONTROLLER ================= */
+    .music-control {
+      position: fixed;
+      bottom: 22px;
+      right: 22px;
+      z-index: 1000;
+      background: linear-gradient(135deg, var(--royal-crimson), var(--deep-maroon));
+      color: var(--bright-gold);
+      border: 2px solid var(--mithila-gold);
+      border-radius: 50px;
+      padding: 11px 20px;
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      font-size: 0.85rem;
+      font-weight: 500;
+      cursor: pointer;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+      transition: all 0.3s ease;
+    }
+
+    .music-control:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 28px rgba(212, 175, 55, 0.35);
+    }
+
+    .music-bars {
+      display: inline-flex;
+      align-items: flex-end;
+      height: 14px;
+      gap: 2px;
+    }
+
+    .music-bars span {
+      width: 3px;
+      background: var(--bright-gold);
+      border-radius: 2px;
+      animation: eq 0.9s infinite ease-in-out;
+    }
+
+    .music-bars.paused span {
+      animation: none;
+      height: 4px !important;
+    }
+
+    .music-bars span:nth-child(1) { height: 6px; animation-delay: 0s; }
+    .music-bars span:nth-child(2) { height: 14px; animation-delay: 0.2s; }
+    .music-bars span:nth-child(3) { height: 9px; animation-delay: 0.4s; }
+
+    @keyframes eq {
+      0%, 100% { height: 4px; }
+      50% { height: 14px; }
+    }
+
+    /* ================= MAIN ROYAL PARCHMENT CONTAINER ================= */
+    .page-wrapper {
+      max-width: 1000px;
+      margin: 28px auto;
+      background: var(--ivory-parchment);
+      background-image: radial-gradient(rgba(212, 175, 55, 0.12) 1px, transparent 1px);
+      background-size: 22px 22px;
+      border: 6px double var(--mithila-gold);
+      border-radius: 18px;
+      box-shadow: 0 30px 80px rgba(0, 0, 0, 0.8);
+      overflow: hidden;
+      position: relative;
+    }
+
+    .madhubani-strip {
+      height: 32px;
+      width: 100%;
+      background-color: var(--royal-crimson);
+      background-image: url("data:image/svg+xml,%3Csvg width='64' height='32' viewBox='0 0 64 32' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 16 L16 3 L32 16 L48 3 L64 16 L48 29 L32 16 L16 29 Z' fill='none' stroke='%23D4AF37' stroke-width='1.5'/%3E%3Cpath d='M8 16 L16 9 L24 16 L16 23 Z' fill='%23135D66' stroke='%23F5E6B3' stroke-width='0.8'/%3E%3Cpath d='M40 16 L48 9 L56 16 L48 23 Z' fill='%23135D66' stroke='%23F5E6B3' stroke-width='0.8'/%3E%3Ccircle cx='16' cy='16' r='2.5' fill='%23E07A16'/%3E%3Ccircle cx='48' cy='16' r='2.5' fill='%23E07A16'/%3E%3Ccircle cx='32' cy='16' r='2.5' fill='%23F5E6B3'/%3E%3C/svg%3E");
+      border-bottom: 2px solid var(--mithila-gold);
+    }
+
+    /* ================= HERO SECTION ================= */
+    .hero {
+      text-align: center;
+      padding: 64px 28px 56px;
+      background: radial-gradient(circle at top center, #FFFDF8 0%, var(--warm-cream) 100%);
+      position: relative;
+    }
+
+    .corner-ornament {
+      position: absolute;
+      width: 96px;
+      height: 96px;
+      pointer-events: none;
+      opacity: 0.85;
+    }
+    .corner-tl { top: 14px; left: 14px; }
+    .corner-tr { top: 14px; right: 14px; transform: scaleX(-1); }
+    .corner-bl { bottom: 14px; left: 14px; transform: scaleY(-1); }
+    .corner-br { bottom: 14px; right: 14px; transform: scale(-1, -1); }
+
+    .mithila-motif {
+      width: 112px;
+      height: 112px;
+      margin: 0 auto 14px;
+      animation: slowSpin 36s linear infinite;
+    }
+
+    @keyframes slowSpin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    .invocation {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.45rem;
+      font-weight: 700;
+      color: var(--royal-crimson);
+      letter-spacing: 1.5px;
+      margin-bottom: 6px;
+    }
+
+    .deities-row {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin: 10px auto 16px;
+      max-width: 680px;
+    }
+
+    .deity-badge {
+      background: #FFFDF9;
+      border: 1.5px solid var(--mithila-gold);
+      color: var(--royal-crimson);
+      padding: 6px 16px;
+      border-radius: 50px;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.12rem;
+      font-weight: 700;
+      box-shadow: 0 4px 12px rgba(107, 15, 26, 0.06);
+    }
+
+    .sub-invocation {
+      font-size: 0.96rem;
+      color: var(--text-muted);
+      max-width: 650px;
+      margin: 0 auto 24px;
+    }
+
+    .couple-names {
+      font-family: 'Cinzel Decorative', serif;
+      font-size: clamp(2.2rem, 5.8vw, 3.6rem);
+      color: var(--royal-crimson);
+      line-height: 1.2;
+      margin: 12px 0;
+      text-shadow: 0 2px 6px rgba(107, 15, 26, 0.12);
+    }
+
+    .ampersand {
+      width: 48px;
+      height: 48px;
+      margin: 8px auto;
+      border-radius: 50%;
+      background: var(--warm-cream);
+      border: 1.5px solid var(--mithila-gold);
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-size: 1.8rem;
+      color: var(--marigold);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .date-badge {
+      display: inline-block;
+      margin-top: 24px;
+      padding: 13px 32px;
+      background: linear-gradient(135deg, var(--royal-crimson), var(--deep-maroon));
+      color: var(--bright-gold);
+      border: 2px solid var(--mithila-gold);
+      border-radius: 50px;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.3rem;
+      font-weight: 700;
+      letter-spacing: 0.6px;
+      box-shadow: 0 8px 22px rgba(107, 15, 26, 0.25);
+    }
+
+    /* ================= SECTION STYLING & SCROLL ANIMATION ================= */
+    section {
+      padding: 64px 34px;
+      border-top: 1px solid rgba(212, 175, 55, 0.45);
+      position: relative;
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 1.35s ease, transform 1.35s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .section-heading {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .section-subtitle-tag {
+      display: inline-block;
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 2.5px;
+      color: var(--marigold);
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+
+    .section-heading h2 {
+      font-family: 'Cinzel Decorative', serif;
+      font-size: clamp(1.6rem, 3.8vw, 2.25rem);
+      color: var(--royal-crimson);
+      margin-bottom: 6px;
+    }
+
+    .section-heading p {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.22rem;
+      font-style: italic;
+      color: var(--text-muted);
+    }
+
+    .divider-ornament {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      margin-top: 10px;
+      color: var(--mithila-gold);
+    }
+
+    .divider-ornament span {
+      height: 1.5px;
+      width: 80px;
+      background: linear-gradient(90deg, transparent, var(--mithila-gold), transparent);
+    }
+
+    /* ================= BRIDE & GROOM FAMILY CARDS ================= */
+    .family-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 28px;
+    }
+
+    .family-card {
+      background: linear-gradient(180deg, #FFFDF9 0%, #FAF1E0 100%);
+      border: 2px solid var(--mithila-gold);
+      border-radius: 16px;
+      padding: 36px 24px;
+      text-align: center;
+      box-shadow: 0 12px 30px rgba(107, 15, 26, 0.08);
+      position: relative;
+      transition: transform 0.3s ease;
+    }
+
+    .family-card:hover {
+      transform: translateY(-4px);
+    }
+
+    .portrait-halo {
+      position: relative;
+      width: 196px;
+      height: 196px;
+      margin: 0 auto 18px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .portrait-ring-svg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      animation: slowSpin 45s linear infinite;
+    }
+
+    .portrait-frame {
+      width: 168px;
+      height: 168px;
+      border-radius: 50%;
+      padding: 4px;
+      background: linear-gradient(135deg, #F5E6B3 0%, #D4AF37 50%, #6B0F1A 100%);
+      box-shadow: 0 8px 24px rgba(107, 15, 26, 0.22);
+      overflow: hidden;
+      z-index: 2;
+    }
+
+    .portrait-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+      border-radius: 50%;
+      display: block;
+      background: var(--warm-cream);
+    }
+
+    .family-role {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 2.5px;
+      color: var(--peacock-teal);
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+
+    .family-card h3 {
+      font-family: 'Cinzel Decorative', serif;
+      font-size: 1.55rem;
+      color: var(--royal-crimson);
+      margin-bottom: 10px;
+    }
+
+    .parents-text {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.18rem;
+      color: var(--text-dark);
+    }
+
+    .parents-text strong {
+      color: var(--royal-crimson);
+      display: block;
+      font-size: 1.25rem;
+      margin-top: 4px;
+    }
+
+    /* ================= COUNTDOWN TIMER ================= */
+    .countdown-section {
+      background: radial-gradient(circle at center, #7D111E 0%, var(--deep-maroon) 100%);
+      color: var(--bright-gold);
+      text-align: center;
+    }
+
+    .countdown-section .section-heading h2 {
+      color: var(--bright-gold);
+    }
+
+    .countdown-section .section-heading p {
+      color: #F6ECD9;
+    }
+
+    .countdown-grid {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 18px;
+      max-width: 660px;
+      margin: 0 auto;
+    }
+
+    .time-box {
+      background: rgba(255, 248, 227, 0.06);
+      border: 2px solid var(--mithila-gold);
+      border-radius: 14px;
+      min-width: 122px;
+      padding: 20px 14px;
+      box-shadow: inset 0 0 18px rgba(212, 175, 55, 0.15);
+    }
+
+    .time-box span {
+      display: block;
+      font-family: 'Cinzel Decorative', serif;
+      font-size: 2.35rem;
+      font-weight: 700;
+      color: #FFF8E3;
+      line-height: 1.1;
+    }
+
+    .time-box label {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 1.8px;
+      color: var(--bright-gold);
+      margin-top: 6px;
+      display: block;
+    }
+
+    /* ================= WEDDING RASAMS & ROYAL TIMELINE SECTION ================= */
+    .wedding-section {
+      background: linear-gradient(180deg, #FDF8EE 0%, #F7EAD3 50%, #FDF8EE 100%);
+    }
+
+    .rasam-timeline {
+      position: relative;
+      max-width: 840px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 30px;
+    }
+
+    .rasam-timeline::before {
+      content: "";
+      position: absolute;
+      top: 24px;
+      bottom: 24px;
+      left: 50%;
+      width: 2px;
+      background: linear-gradient(180deg, transparent, var(--mithila-gold), var(--marigold), var(--mithila-gold), transparent);
+      transform: translateX(-50%);
+    }
+
+    .rasam-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: relative;
+      width: 100%;
+    }
+
+    .rasam-row:nth-child(even) {
+      flex-direction: row-reverse;
+    }
+
+    .timeline-node {
+      position: absolute;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: var(--royal-crimson);
+      border: 3px solid var(--mithila-gold);
+      color: var(--bright-gold);
+      font-family: 'Cinzel Decorative', serif;
+      font-weight: 700;
+      font-size: 0.95rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 0 0 6px var(--ivory-parchment), 0 6px 16px rgba(107, 15, 26, 0.25);
+      z-index: 3;
+    }
+
+    .rasam-card {
+      width: calc(50% - 42px);
+      background: #FFFDF9;
+      border: 1.5px solid var(--mithila-gold);
+      border-radius: 16px;
+      padding: 26px 24px;
+      box-shadow: 0 12px 30px rgba(107, 15, 26, 0.08);
+      position: relative;
+      transition: transform 0.35s ease, box-shadow 0.35s ease;
+    }
+
+    .rasam-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 18px 38px rgba(107, 15, 26, 0.16);
+    }
+
+    .rasam-card-header {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 12px;
+    }
+
+    .rasam-icon-box {
+      width: 54px;
+      height: 54px;
+      min-width: 54px;
+      border-radius: 12px;
+      background: var(--warm-cream);
+      border: 1.5px solid var(--mithila-gold);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .rasam-day-pill {
+      display: inline-block;
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      font-weight: 600;
+      color: var(--peacock-teal);
+      margin-bottom: 2px;
+    }
+
+    .rasam-card h3 {
+      font-family: 'Cinzel Decorative', serif;
+      font-size: 1.32rem;
+      color: var(--royal-crimson);
+      line-height: 1.25;
+    }
+
+    .rasam-desc {
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-size: 1.08rem;
+      color: var(--text-muted);
+      margin-bottom: 14px;
+      padding-bottom: 12px;
+      border-bottom: 1px dashed rgba(212, 175, 55, 0.5);
+    }
+
+    .event-detail {
+      font-size: 0.9rem;
+      color: var(--text-dark);
+      margin-bottom: 7px;
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+    }
+
+    .event-detail strong {
+      color: var(--royal-crimson);
+      min-width: 56px;
+    }
+
+    .map-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin-top: 12px;
+      padding: 7px 16px;
+      border-radius: 50px;
+      background: var(--warm-cream);
+      border: 1px solid var(--mithila-gold);
+      color: var(--royal-crimson);
+      font-size: 0.82rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: all 0.25s ease;
+    }
+
+    .map-btn:hover {
+      background: var(--royal-crimson);
+      color: var(--bright-gold);
+    }
+
+    .rasam-card.grand-vivah {
+      background: linear-gradient(145deg, #6B0F1A 0%, #44060D 100%);
+      border: 2.5px solid var(--mithila-gold);
+      color: #FFF8E3;
+      box-shadow: 0 18px 42px rgba(107, 15, 26, 0.32);
+    }
+
+    .rasam-card.grand-vivah .rasam-icon-box {
+      background: rgba(255, 248, 227, 0.1);
+      border-color: var(--bright-gold);
+    }
+
+    .rasam-card.grand-vivah .rasam-day-pill {
+      color: #FFB703;
+    }
+
+    .rasam-card.grand-vivah h3 {
+      color: var(--bright-gold);
+    }
+
+    .rasam-card.grand-vivah .rasam-desc {
+      color: #F3DEC0;
+      border-bottom-color: rgba(245, 230, 179, 0.3);
+    }
+
+    .rasam-card.grand-vivah .event-detail {
+      color: #FFF8E3;
+    }
+
+    .rasam-card.grand-vivah .event-detail strong {
+      color: var(--bright-gold);
+    }
+
+    .rasam-card.grand-vivah .map-btn {
+      background: linear-gradient(135deg, #F5E6B3, #D4AF37);
+      color: #3A040A;
+      border: none;
+    }
+
+    .rasam-card.grand-vivah .map-btn:hover {
+      transform: scale(1.03);
+      box-shadow: 0 6px 18px rgba(245, 230, 179, 0.45);
+    }
+
+    /* ================= MITHILA TRADITIONS & VENUES SECTIONS ================= */
+    .traditions-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .tradition-box {
+      background: #FFFDF9;
+      border: 1.5px solid var(--mithila-gold);
+      border-radius: 14px;
+      padding: 22px 18px;
+      box-shadow: 0 8px 20px rgba(107, 15, 26, 0.05);
+    }
+
+    .tradition-box h3 {
+      font-family: 'Cinzel Decorative', serif;
+      font-size: 1.12rem;
+      color: var(--royal-crimson);
+      margin-bottom: 8px;
+    }
+
+    .tradition-box p {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+
+    .venues-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 24px;
+    }
+
+    .venue-card {
+      background: linear-gradient(180deg, #FFFDF9 0%, #FAF1E0 100%);
+      border: 2px solid var(--mithila-gold);
+      border-radius: 16px;
+      padding: 28px 24px;
+      box-shadow: 0 10px 26px rgba(107, 15, 26, 0.07);
+    }
+
+    .venue-card h3 {
+      font-family: 'Cinzel Decorative', serif;
+      font-size: 1.3rem;
+      color: var(--royal-crimson);
+      margin-bottom: 6px;
+    }
+
+    .venue-address {
+      font-weight: 600;
+      color: var(--peacock-teal);
+      font-size: 0.92rem;
+      margin-bottom: 10px;
+    }
+
+    .venue-card p {
+      font-size: 0.9rem;
+      color: var(--text-dark);
+      margin-bottom: 12px;
+    }
+
+    /* ================= SHARE SECTION ================= */
+    .share-box {
+      text-align: center;
+      background: linear-gradient(180deg, #FFFDF9 0%, var(--warm-cream) 100%);
+      border: 2px dashed var(--mithila-gold);
+      border-radius: 16px;
+      padding: 38px 22px;
+    }
+
+    .whatsapp-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: #25D366;
+      color: #FFFFFF;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1rem;
+      padding: 15px 32px;
+      border-radius: 50px;
+      margin-top: 16px;
+      box-shadow: 0 8px 22px rgba(37, 211, 102, 0.35);
+      transition: transform 0.25s ease, background 0.25s ease;
+    }
+
+    .whatsapp-btn:hover {
+      background: #1EBE5D;
+      transform: scale(1.04);
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px 20px;
+      background: var(--royal-crimson);
+      color: var(--bright-gold);
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.15rem;
+      line-height: 1.65;
+    }
+
+    /* ================= RESPONSIVE MOBILE TIMELINE ================= */
+    @media (max-width: 780px) {
+      .rasam-timeline::before {
+        left: 22px;
+        transform: none;
+      }
+      .timeline-node {
+        left: 22px;
+        width: 38px;
+        height: 38px;
+        font-size: 0.85rem;
+      }
+      .rasam-row,
+      .rasam-row:nth-child(even) {
+        flex-direction: row;
+        justify-content: flex-end;
+      }
+      .rasam-card {
+        width: calc(100% - 56px);
+      }
+    }
+
+    @media (max-width: 600px) {
+      .page-wrapper {
+        margin: 10px;
+      }
+      section {
+        padding: 46px 18px;
+      }
+      .corner-ornament {
+        width: 64px;
+        height: 64px;
+      }
+      .time-box {
+        min-width: 72px;
+        padding: 12px 8px;
+      }
+      .time-box span {
+        font-size: 1.65rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Floating Marigold Petals -->
+  <div id="petals-container" aria-hidden="true"></div>
+
+  <!-- Background Audio ("Ram Ram Jai Raja Ram, Ram Ram Jai Sita Ram") -->
+  <audio id="wedding-audio" loop preload="auto">
+    <source src="song.mp3" type="audio/mpeg" />
+  </audio>
+
+  <!-- Floating Music Toggle Button -->
+  <button class="music-control" id="music-toggle" aria-label="Toggle Background Music">
+    <div class="music-bars paused" id="music-bars">
+      <span></span><span></span><span></span>
+    </div>
+    <span id="music-label">Play Bhajan</span>
+  </button>
+
+  <!-- Digital Invitation Entrance Animation -->
+  <div id="entrance-overlay">
+    <div class="envelope-card">
+      <div class="sacred-mantra">
+        ॥ श्री गणेशाय नमः ॥<br>
+        ॥ श्री राधेकृष्णाय नमः ॥ श्री संतोषी मातायै नमः ॥
+      </div>
+      <svg width="84" height="84" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="50" cy="50" r="46" stroke="#D4AF37" stroke-width="2" stroke-dasharray="4 3"/>
+        <path d="M50 16C56 26 62 32 50 42C38 32 44 26 50 16Z" fill="#E07A16"/>
+        <path d="M33 25C41 30 45 36 41 44C32 40 30 33 33 25Z" fill="#F5E6B3"/>
+        <path d="M67 25C59 30 55 36 59 44C68 40 70 33 67 25Z" fill="#F5E6B3"/>
+        <path d="M34 45H66L62 53C69 57 71 68 65 76C60 82 40 82 35 76C29 68 31 57 38 53L34 45Z" fill="#D4AF37"/>
+        <path d="M42 63L50 56L58 63L50 70Z" fill="#6B0F1A"/>
+      </svg>
+      <h1 class="envelope-title">Ayush &amp; Diksha</h1>
+      <p class="envelope-subtitle">Royal Mithila Vivah Nimantran</p>
+      <button class="open-invite-btn" id="open-btn">Open Royal Invitation</button>
+    </div>
+  </div>
+
+  <!-- Main Invitation Website -->
+  <main class="page-wrapper">
+    <div class="madhubani-strip"></div>
+
+    <!-- Hero Section -->
+    <header class="hero">
+      <svg class="corner-ornament corner-tl" viewBox="0 0 100 100" fill="none">
+        <path d="M4 96V24C4 12.9543 12.9543 4 24 4H96" stroke="#D4AF37" stroke-width="3"/>
+        <path d="M14 84V30C14 21.1634 21.1634 14 30 14H84" stroke="#6B0F1A" stroke-width="1.5" stroke-dasharray="3 3"/>
+        <circle cx="24" cy="24" r="8" fill="#E07A16"/>
+        <circle cx="24" cy="24" r="3.5" fill="#FFF8E3"/>
+        <path d="M42 14C46 22 52 22 56 14" stroke="#135D66" stroke-width="2"/>
+        <path d="M14 42C22 46 22 52 14 56" stroke="#135D66" stroke-width="2"/>
+      </svg>
+      <svg class="corner-ornament corner-tr" viewBox="0 0 100 100" fill="none">
+        <path d="M4 96V24C4 12.9543 12.9543 4 24 4H96" stroke="#D4AF37" stroke-width="3"/>
+        <path d="M14 84V30C14 21.1634 21.1634 14 30 14H84" stroke="#6B0F1A" stroke-width="1.5" stroke-dasharray="3 3"/>
+        <circle cx="24" cy="24" r="8" fill="#E07A16"/>
+        <circle cx="24" cy="24" r="3.5" fill="#FFF8E3"/>
+      </svg>
+      <svg class="corner-ornament corner-bl" viewBox="0 0 100 100" fill="none">
+        <path d="M4 96V24C4 12.9543 12.9543 4 24 4H96" stroke="#D4AF37" stroke-width="3"/>
+        <circle cx="24" cy="24" r="8" fill="#E07A16"/>
+        <circle cx="24" cy="24" r="3.5" fill="#FFF8E3"/>
+      </svg>
+      <svg class="corner-ornament corner-br" viewBox="0 0 100 100" fill="none">
+        <path d="M4 96V24C4 12.9543 12.9543 4 24 4H96" stroke="#D4AF37" stroke-width="3"/>
+        <circle cx="24" cy="24" r="8" fill="#E07A16"/>
+        <circle cx="24" cy="24" r="3.5" fill="#FFF8E3"/>
+      </svg>
+
+      <svg class="mithila-motif" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="60" cy="60" r="54" stroke="#6B0F1A" stroke-width="2" stroke-dasharray="3 3"/>
+        <circle cx="60" cy="60" r="44" stroke="#D4AF37" stroke-width="2.5"/>
+        <circle cx="60" cy="60" r="24" fill="#6B0F1A"/>
+        <circle cx="60" cy="60" r="14" fill="#E07A16"/>
+        <circle cx="60" cy="60" r="6" fill="#F5E6B3"/>
+        <path d="M60 6L65 21H55L60 6Z" fill="#6B0F1A"/>
+        <path d="M60 114L65 99H55L60 114Z" fill="#6B0F1A"/>
+        <path d="M6 60L21 55V65L6 60Z" fill="#6B0F1A"/>
+        <path d="M114 60L99 55V65L114 60Z" fill="#6B0F1A"/>
+        <path d="M22 22L35 28L28 35L22 22Z" fill="#135D66"/>
+        <path d="M98 22L85 28L92 35L98 22Z" fill="#135D66"/>
+        <path d="M22 98L35 92L28 85L22 98Z" fill="#135D66"/>
+        <path d="M98 98L85 92L92 85L98 98Z" fill="#135D66"/>
+      </svg>
+
+      <div class="invocation">
+        <span class="slow-write slow-write-delay-1">॥ श्री गणेशाय नमः ॥</span>
+      </div>
+      <div class="deities-row">
+        <span class="deity-badge">&#10022; श्री राधे कृष्ण (Radhe Krishna)</span>
+        <span class="deity-badge">&#10022; श्री संतोषी माता (Santoshi Mata)</span>
+      </div>
+
+      <p class="sub-invocation">
+        <span class="slow-write slow-write-block slow-write-delay-2">
+          With the divine blessings of Lord Shri Ganesha, Shri Radhe Krishna, and Goddess Santoshi Mata, we cordially solicit your gracious presence and blessings on the auspicious occasion of the wedding of
+        </span>
+      </p>
+
+      <h1 class="couple-names">
+        <span class="slow-write slow-write-delay-2">Ayush Kayastha</span>
+        <span class="ampersand">&amp;</span>
+        <span class="slow-write slow-write-delay-3">Diksha Karn</span>
+      </h1>
+
+      <div class="date-badge">
+        Wednesday, 3rd March 2027 &bull; २०८३ फाल्गुन १९ गते
+      </div>
+    </header>
+
+    <!-- Bride & Groom Portraits + Family Section -->
+    <section class="reveal">
+      <div class="section-heading">
+        <span class="section-subtitle-tag">Auspicious Union</span>
+        <h2><span class="slow-write">The Bride &amp; The Groom</span></h2>
+        <p><span class="slow-write">Blessed by Radhe Krishna &amp; Santoshi Mata, uniting two families in sacred Mithila tradition</span></p>
+        <div class="divider-ornament"><span></span>&#10022;<span></span></div>
+      </div>
+
+      <div class="family-grid">
+        <div class="family-card">
+          <div class="portrait-halo">
+            <svg class="portrait-ring-svg" viewBox="0 0 180 180" fill="none">
+              <circle cx="90" cy="90" r="86" stroke="#D4AF37" stroke-width="2" stroke-dasharray="6 4"/>
+              <circle cx="90" cy="90" r="80" stroke="#6B0F1A" stroke-width="1"/>
+            </svg>
+            <div class="portrait-frame">
+              <img id="groom-img" src="groom.jpg" alt="Ayush Kayastha (Groom)" />
+            </div>
+          </div>
+          <div class="family-role">The Groom</div>
+          <h3>Ayush Kayastha</h3>
+          <p class="parents-text">
+            Beloved Son of
+            <strong>Mrs. Rina Karn &amp; Mr. Birendra Kumar Karn</strong>
+          </p>
+        </div>
+
+        <div class="family-card">
+          <div class="portrait-halo">
+            <svg class="portrait-ring-svg" viewBox="0 0 180 180" fill="none">
+              <circle cx="90" cy="90" r="86" stroke="#D4AF37" stroke-width="2" stroke-dasharray="6 4"/>
+              <circle cx="90" cy="90" r="80" stroke="#6B0F1A" stroke-width="1"/>
+            </svg>
+            <div class="portrait-frame">
+              <img id="bride-img" src="bride.jpg" alt="Diksha Karn (Bride)" />
+            </div>
+          </div>
+          <div class="family-role">The Bride</div>
+          <h3>Diksha Karn</h3>
+          <p class="parents-text">
+            Beloved Daughter of
+            <strong>Mrs. Mamta Karn &amp; Mr. Gauree Shankar Lal Karna</strong>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Live Countdown Timer -->
+    <section class="countdown-section reveal">
+      <div class="section-heading">
+        <span class="section-subtitle-tag" style="color: #FFB703;">Shubh Muhurat</span>
+        <h2><span class="slow-write">Countdown to Shubh Vivah</span></h2>
+        <p><span class="slow-write">Counting down the auspicious moments until the sacred vows in Janakpurdham</span></p>
+        <div class="divider-ornament"><span></span>&#10022;<span></span></div>
+      </div>
+
+      <div class="countdown-grid" id="countdown">
+        <div class="time-box">
+          <span id="days">00</span>
+          <label>Days</label>
+        </div>
+        <div class="time-box">
+          <span id="hours">00</span>
+          <label>Hours</label>
+        </div>
+        <div class="time-box">
+          <span id="minutes">00</span>
+          <label>Minutes</label>
+        </div>
+        <div class="time-box">
+          <span id="seconds">00</span>
+          <label>Seconds</label>
+        </div>
+      </div>
+    </section>
+
+    <!-- WEDDING RASAMS & ROYAL TIMELINE SECTION -->
+    <section class="wedding-section reveal">
+      <div class="section-heading">
+        <span class="section-subtitle-tag">Vivah Karyakram</span>
+        <h2><span class="slow-write">Royal Mithila Wedding Rasams</span></h2>
+        <p><span class="slow-write">Join us as we celebrate every sacred ritual, song, and blessing</span></p>
+        <div class="divider-ornament"><span></span>&#10022;<span></span></div>
+      </div>
+
+      <div class="rasam-timeline">
+        <!-- Event 1: Kumran -->
+        <div class="rasam-row">
+          <div class="timeline-node">१</div>
+          <article class="rasam-card">
+            <div class="rasam-card-header">
+              <div class="rasam-icon-box">
+                <svg width="32" height="32" viewBox="0 0 64 64" fill="none">
+                  <path d="M32 10C36 17 40 21 32 28C24 21 28 17 32 10Z" fill="#E07A16"/>
+                  <path d="M21 16C26 19 29 23 26 29C20 26 19 21 21 16Z" fill="#135D66"/>
+                  <path d="M43 16C38 19 35 23 38 29C44 26 45 21 43 16Z" fill="#135D66"/>
+                  <path d="M22 30H42L39 36C44 39 45 46 41 52C38 56 26 56 23 52C19 46 20 39 25 36L22 30Z" fill="#6B0F1A"/>
+                  <circle cx="32" cy="43" r="4" fill="#D4AF37"/>
+                </svg>
+              </div>
+              <div>
+                <div class="rasam-day-pill">Day 1 &bull; Sacred Invocation</div>
+                <h3>Kumran</h3>
+              </div>
+            </div>
+            <p class="rasam-desc">
+              <span class="slow-write slow-write-block">Traditional Maithili ritual invoking ancestral and divine blessings with sacred folk songs to herald the wedding festivities.</span>
+            </p>
+            <div class="event-detail">
+              <strong>Date:</strong>
+              <span>1st March 2027 (2083 Falgun 17 B.S.)</span>
+            </div>
+            <div class="event-detail">
+              <strong>Venue:</strong>
+              <span>Niji Niwas, Suga Bhawani Patti, Mahottari</span>
+            </div>
+            <a class="map-btn" href="https://maps.app.goo.gl/qVYev79M9SEPsVr29" target="_blank" rel="noopener">
+              &#128205; Open in Google Maps
+            </a>
+          </article>
+        </div>
+
+        <!-- Event 2: Haldi, Mehandi & Sangeet -->
+        <div class="rasam-row">
+          <div class="timeline-node">२</div>
+          <article class="rasam-card">
+            <div class="rasam-card-header">
+              <div class="rasam-icon-box">
+                <svg width="32" height="32" viewBox="0 0 64 64" fill="none">
+                  <circle cx="32" cy="32" r="22" stroke="#E07A16" stroke-width="2" stroke-dasharray="3 2"/>
+                  <circle cx="32" cy="32" r="14" fill="#FFB703"/>
+                  <circle cx="32" cy="32" r="7" fill="#6B0F1A"/>
+                  <circle cx="32" cy="32" r="2.5" fill="#FFF8E3"/>
+                </svg>
+              </div>
+              <div>
+                <div class="rasam-day-pill">Day 2 &bull; Colors, Henna &amp; Folk Melodies</div>
+                <h3>Haldi, Mehandi &amp; Sangeet</h3>
+              </div>
+            </div>
+            <p class="rasam-desc">
+              <span class="slow-write slow-write-block">A vibrant celebration of auspicious turmeric blessings, intricate henna art, and joyous Maithili Vivah Geet &amp; dance.</span>
+            </p>
+            <div class="event-detail">
+              <strong>Date:</strong>
+              <span>2nd March 2027 (2083 Falgun 18 B.S.)</span>
+            </div>
+            <div class="event-detail">
+              <strong>Venue:</strong>
+              <span>Niji Niwas, Suga Bhawani Patti, Mahottari</span>
+            </div>
+            <a class="map-btn" href="https://maps.app.goo.gl/qVYev79M9SEPsVr29" target="_blank" rel="noopener">
+              &#128205; Open in Google Maps
+            </a>
+          </article>
+        </div>
+
+        <!-- Event 3: Preeti Bhoj -->
+        <div class="rasam-row">
+          <div class="timeline-node">३</div>
+          <article class="rasam-card">
+            <div class="rasam-card-header">
+              <div class="rasam-icon-box">
+                <svg width="32" height="32" viewBox="0 0 64 64" fill="none">
+                  <path d="M32 14C36 21 38 25 32 30C26 25 28 21 32 14Z" fill="#E07A16"/>
+                  <path d="M16 34H48C46 43 40 48 32 48C24 48 18 43 16 34Z" fill="#6B0F1A"/>
+                  <rect x="24" y="48" width="16" height="4" rx="2" fill="#D4AF37"/>
+                </svg>
+              </div>
+              <div>
+                <div class="rasam-day-pill">Day 3 &bull; Royal Feast &amp; Hospitality</div>
+                <h3>Preeti Bhoj</h3>
+              </div>
+            </div>
+            <p class="rasam-desc">
+              <span class="slow-write slow-write-block">Warm Mithila hospitality and a grand festive banquet honoring our cherished relatives, guests, and well-wishers.</span>
+            </p>
+            <div class="event-detail">
+              <strong>Date:</strong>
+              <span>3rd March 2027 (2083 Falgun 19 B.S.)</span>
+            </div>
+            <div class="event-detail">
+              <strong>Time:</strong>
+              <span>From 2:00 PM onwards</span>
+            </div>
+            <div class="event-detail">
+              <strong>Venue:</strong>
+              <span>Niji Niwas, Suga Bhawani Patti, Mahottari</span>
+            </div>
+            <a class="map-btn" href="https://maps.app.goo.gl/qVYev79M9SEPsVr29" target="_blank" rel="noopener">
+              &#128205; Open in Google Maps
+            </a>
+          </article>
+        </div>
+
+        <!-- Event 4: Grand Shubh Vivah -->
+        <div class="rasam-row">
+          <div class="timeline-node" style="background: #E07A16; color: #FFF8E3;">&#10022;</div>
+          <article class="rasam-card grand-vivah">
+            <div class="rasam-card-header">
+              <div class="rasam-icon-box">
+                <svg width="34" height="34" viewBox="0 0 64 64" fill="none">
+                  <path d="M10 24L32 10L54 24H10Z" fill="#D4AF37"/>
+                  <rect x="16" y="24" width="4" height="28" fill="#F5E6B3"/>
+                  <rect x="44" y="24" width="4" height="28" fill="#F5E6B3"/>
+                  <path d="M32 30C36 36 39 40 32 46C25 40 28 36 32 30Z" fill="#FFB703"/>
+                  <rect x="12" y="52" width="40" height="4" rx="2" fill="#D4AF37"/>
+                </svg>
+              </div>
+              <div>
+                <div class="rasam-day-pill">The Sacred Union &bull; Janakpurdham</div>
+                <h3>Shubh Vivah</h3>
+              </div>
+            </div>
+            <p class="rasam-desc">
+              <span class="slow-write slow-write-block">Parichhan, Kanyadaan, Sindoor Daan &amp; Saptapadi — uniting Ayush &amp; Diksha in sacred matrimony in the holy city of Janakpurdham.</span>
+            </p>
+            <div class="event-detail">
+              <strong>Date:</strong>
+              <span>3rd March 2027 (2083 Falgun 19 B.S.)</span>
+            </div>
+            <div class="event-detail">
+              <strong>Venue:</strong>
+              <span>Niji Niwas, Bishwokarma Chowk, Janakpurdham</span>
+            </div>
+            <a class="map-btn" href="https://maps.app.goo.gl/yFQWKYYvx4WcG59R6" target="_blank" rel="noopener">
+              &#128205; Open Janakpurdham Venue Map
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mithila Traditions & Sacred Significance -->
+    <section class="reveal">
+      <div class="section-heading">
+        <span class="section-subtitle-tag">Sacred Heritage</span>
+        <h2><span class="slow-write">Essence of Mithila Vivah</span></h2>
+        <p><span class="slow-write">Timeless customs steeped in devotion, harmony, and joy</span></p>
+        <div class="divider-ornament"><span></span>&#10022;<span></span></div>
+      </div>
+
+      <div class="traditions-grid">
+        <div class="tradition-box">
+          <h3>Divine Grace</h3>
+          <p>Beginning with Lord Ganesha, Radhe Krishna, and Santoshi Mata, every ritual seeks peace, harmony, and lasting prosperity for the couple.</p>
+        </div>
+        <div class="tradition-box">
+          <h3>Maithili Geet &amp; Art</h3>
+          <p>Traditional songs and auspicious motifs celebrate love, family warmth, and the rich cultural heritage of Mithila.</p>
+        </div>
+        <div class="tradition-box">
+          <h3>Parichhan &amp; Mandap</h3>
+          <p>A ceremonial welcome and sacred vows around the Agni, symbolizing mutual respect, companionship, and lifelong commitment.</p>
+        </div>
+        <div class="tradition-box">
+          <h3>Preeti Bhoj</h3>
+          <p>A celebration of togetherness where families, elders, and loved ones gather to share festive dishes and heartfelt blessings.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Venues & Directions Section -->
+    <section class="reveal" style="background: linear-gradient(180deg, #FDF8EE 0%, #F7EAD3 100%);">
+      <div class="section-heading">
+        <span class="section-subtitle-tag">Sthal &amp; Margdarshan</span>
+        <h2><span class="slow-write">Wedding Venues</span></h2>
+        <p><span class="slow-write">We look forward to welcoming you across our celebrations</span></p>
+        <div class="divider-ornament"><span></span>&#10022;<span></span></div>
+      </div>
+
+      <div class="venues-grid">
+        <div class="venue-card">
+          <h3>Pre-Wedding Rasams &amp; Preeti Bhoj</h3>
+          <div class="venue-address">Niji Niwas, Suga Bhawani Patti, Mahottari</div>
+          <p>Hosting Kumran (March 1), Haldi, Mehandi &amp; Sangeet (March 2), and Preeti Bhoj from 2:00 PM (March 3).</p>
+          <a class="map-btn" href="https://maps.app.goo.gl/qVYev79M9SEPsVr29" target="_blank" rel="noopener">
+            &#128205; Directions to Mahottari
+          </a>
+        </div>
+
+        <div class="venue-card">
+          <h3>Shubh Vivah Ceremony</h3>
+          <div class="venue-address">Niji Niwas, Bishwokarma Chowk, Janakpurdham</div>
+          <p>Hosting the auspicious Shubh Vivah rituals on Wednesday, 3rd March 2027 (2083 Falgun 19 B.S.).</p>
+          <a class="map-btn" href="https://maps.app.goo.gl/yFQWKYYvx4WcG59R6" target="_blank" rel="noopener">
+            &#128205; Directions to Janakpurdham
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- WhatsApp Sharing Section -->
+    <section class="reveal">
+      <div class="share-box">
+        <div class="section-heading" style="margin-bottom: 12px;">
+          <span class="section-subtitle-tag">Nimantran</span>
+          <h2><span class="slow-write">Share This Invitation</span></h2>
+          <p><span class="slow-write">Spread the joy with family and friends on WhatsApp</span></p>
+        </div>
+        <a id="whatsapp-share-btn" class="whatsapp-btn" href="#" target="_blank" rel="noopener">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+          </svg>
+          Share on WhatsApp
+        </a>
+      </div>
+    </section>
+
+    <footer>
+      ॥ श्री गणेशाय नमः ॥ श्री राधेकृष्णाय नमः ॥ श्री संतोषी मातायै नमः ॥<br>
+      With Warm Regards, Karn &amp; Kayastha Families
+    </footer>
+
+    <div class="madhubani-strip"></div>
+  </main>
+
+  <script>
+    // ================= LOCAL FOLDER PORTRAIT IMAGES =================
+    const GROOM_IMAGE_URL = "groom.jpg";
+    const BRIDE_IMAGE_URL = "bride.jpg";
+
+    const groomImgEl = document.getElementById("groom-img");
+    const brideImgEl = document.getElementById("bride-img");
+
+    groomImgEl.src = GROOM_IMAGE_URL;
+    brideImgEl.src = BRIDE_IMAGE_URL;
+
+    // ================= FLOATING MARIGOLD PETALS =================
+    const petalsContainer = document.getElementById('petals-container');
+    for (let i = 0; i < 18; i++) {
+      const petal = document.createElement('div');
+      petal.className = 'petal';
+      petal.style.left = Math.random() * 100 + 'vw';
+      petal.style.animationDuration = (9 + Math.random() * 10) + 's';
+      petal.style.animationDelay = (Math.random() * 8) + 's';
+      petal.style.transform = `scale(${0.7 + Math.random() * 0.7})`;
+      petalsContainer.appendChild(petal);
+    }
+
+    // ================= 1. ENTRANCE ANIMATION & BACKGROUND AUDIO =================
+    const openBtn = document.getElementById('open-btn');
+    const overlay = document.getElementById('entrance-overlay');
+    const audio = document.getElementById('wedding-audio');
+    const musicToggle = document.getElementById('music-toggle');
+    const musicBars = document.getElementById('music-bars');
+    const musicLabel = document.getElementById('music-label');
+    let isPlaying = false;
+
+    function updateMusicUI(playing, labelText) {
+      isPlaying = playing;
+      if (playing) {
+        musicBars.classList.remove('paused');
+        musicLabel.textContent = labelText || 'Pause Bhajan';
+      } else {
+        musicBars.classList.add('paused');
+        musicLabel.textContent = labelText || 'Play Bhajan';
+      }
+    }
+
+    function playAudioSafely() {
+      audio.load();
+      const promise = audio.play();
+      if (promise !== undefined) {
+        promise.then(() => {
+          updateMusicUI(true, 'Pause Bhajan');
+        }).catch(() => {
+          updateMusicUI(false, 'Tap to Play Bhajan');
+        });
+      }
+    }
+
+    audio.addEventListener('error', () => {
+      updateMusicUI(false, 'Check song.mp3');
+    });
+
+    openBtn.addEventListener('click', () => {
+      overlay.classList.add('opened');
+      playAudioSafely();
+    });
+
+    musicToggle.addEventListener('click', () => {
+      if (isPlaying) {
+        audio.pause();
+        updateMusicUI(false, 'Play Bhajan');
+      } else {
+        playAudioSafely();
+      }
+    });
+
+    // ================= 2. LIVE COUNTDOWN TIMER =================
+    const weddingTargetDate = new Date('2027-03-03T19:00:00+05:45').getTime();
+
+    function updateCountdown() {
+      const now = new Date().getTime();
+      const distance = weddingTargetDate - now;
+
+      if (distance <= 0) {
+        document.getElementById('countdown').innerHTML =
+          '<p style="font-family: \'Cinzel Decorative\', serif; font-size: 1.5rem;">॥ शुभ विवाह सम्पन्न ॥</p>';
+        return;
+      }
+
+      const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+      const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+      const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+      document.getElementById('days').textContent = String(days).padStart(2, '0');
+      document.getElementById('hours').textContent = String(hours).padStart(2, '0');
+      document.getElementById('minutes').textContent = String(minutes).padStart(2, '0');
+      document.getElementById('seconds').textContent = String(seconds).padStart(2, '0');
+    }
+
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+
+    // ================= 3. WHATSAPP DIRECT SHARE LINK =================
+    const whatsappBtn = document.getElementById('whatsapp-share-btn');
+    whatsappBtn.addEventListener('click', (e) => {
+      e.preventDefault();
+      const siteUrl = window.location.href;
+      const inviteText =
+        `॥ श्री गणेशाय नमः ॥\n` +
+        `॥ श्री राधेकृष्णाय नमः ॥ श्री संतोषी मातायै नमः ॥\n\n` +
+        `You are cordially invited to the Royal Mithila Wedding of *Ayush Kayastha* & *Diksha Karn*!\n\n` +
+        `📅 *Shubh Vivah:* 3rd March 2027 (2083 Falgun 19 B.S.)\n` +
+        `📍 *Venue:* Niji Niwas, Bishwokarma Chowk, Janakpurdham\n\n` +
+        `Tap below to open the digital invitation card & full event schedule:\n${siteUrl}`;
+
+      const whatsappUrl = `https://api.whatsapp.com/send?text=${encodeURIComponent(inviteText)}`;
+      window.open(whatsappUrl, '_blank');
+    });
+
+    // ================= 4. SCROLL REVEAL & SLOW WRITING ANIMATIONS =================
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          entry.target.querySelectorAll('.slow-write').forEach((el, idx) => {
+            setTimeout(() => {
+              el.classList.add('writing-active');
+            }, idx * 650);
+          });
+        }
+      });
+    }, { threshold: 0.12 });
+
+    document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
+  </script>
+</body>
+</html>
